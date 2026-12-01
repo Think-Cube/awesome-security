@@ -298,6 +298,7 @@ A curated collection of fantastic software, libraries, documents, books, and res
 ## 🐛 Vulnerability Management
 
 * [Grype](https://github.com/anchore/grype) – vulnerability scanner for container images and filesystems.
+* [HOG3 Security](https://hog3.com/) – continuous autonomous AI pentesting for applications, APIs, and infrastructure.
 * [Nessus](https://www.tenable.com/products/nessus) – widely used commercial vulnerability scanner.
 * [OpenVAS](https://www.openvas.org/) – open source vulnerability scanner.
 * [Qualys Community Edition](https://www.qualys.com/community-edition/) – free version of Qualys vulnerability scanner.
