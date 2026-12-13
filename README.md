@@ -131,6 +131,10 @@ A curated collection of fantastic software, libraries, documents, books, and res
 
 * [DocBleach](https://github.com/docbleach/DocBleach) – open-source CDR software sanitizing Office, PDF and RTF documents.
 
+### 🔒 Remote Browser Isolation
+
+* [BrowserBox](https://browserbox.io/go/gh-awesome-thinkcube-sec?to=evaluate) – commercial self-hosted remote browser isolation running untrusted sites and PDFs off-endpoint with DLP controls.
+
 ### ⚙️ Configuration Management
 
 * [Rudder](https://www.rudder.io/) – web-driven, role-based solution for IT Infrastructure Automation and Compliance.
