@@ -25,7 +25,7 @@ A curated collection of fantastic software, libraries, documents, books, and res
 * [httpry](https://github.com/jbittel/httpry) – specialized packet sniffer for displaying and logging HTTP traffic.
 * [justniffer](https://github.com/onotelli/justniffer) – network protocol analyzer that captures traffic and produces customized logs.
 * [ngrep](https://github.com/jpr5/ngrep) – pcap-aware tool applying grep-like features to the network layer.
-* [ntopng](https://www.ntop.org/products/traffic-analysis/ntop/) – network traffic probe showing usage similar to the Unix `top` command.
+* [ntopng](https://www.ntop.org/products/traffic-analysis/ntopng/) – network traffic probe showing usage similar to the Unix `top` command.
 * [passivedns](https://github.com/gamelinux/passivedns) – tool to collect DNS records passively for incident handling and NSM.
 * [sagan](https://sagan.readthedocs.io/) – multi-threaded, real-time log analysis engine with a Snort-like rule set.
 
@@ -50,7 +50,6 @@ A curated collection of fantastic software, libraries, documents, books, and res
 
 * [Amun](https://github.com/zeroq/amun) – Python-based low-interaction honeypot.
 * [awesome-honeypots](https://github.com/paralax/awesome-honeypots) – the canonical awesome honeypot list.
-* [Bifrozt](https://github.com/Bifrozt/bifrozt-ansible) – NAT device that works as a transparent SSHv2 proxy between an attacker and your honeypot.
 * [Conpot](http://conpot.org/) – ICS/SCADA low-interactive server-side honeypot.
 * [Cuckoo Sandbox](https://cuckoosandbox.org/) – open source software for automating analysis of suspicious files.
 * [Dionaea](https://github.com/DinoTools/dionaea) – nepenthes successor honeypot embedding Python as scripting language.
@@ -59,7 +58,6 @@ A curated collection of fantastic software, libraries, documents, books, and res
 * [HoneyPy](https://github.com/foospidy/HoneyPy) – low to medium interaction honeypot, easy to deploy and extend.
 * [HonSSH](https://github.com/tnich/honssh) – high-interaction honeypot sitting between an attacker and a honeypot over SSH.
 * [Kippo](https://github.com/desaster/kippo) – medium interaction SSH honeypot for logging brute force attacks.
-* [Kojoney](https://github.com/sec-tools/kojoney) – low level interaction honeypot emulating an SSH server.
 * [WebDecoy API Honeypots](https://docs.webdecoy.com/protection-setup/endpoints/) – hosted HTTP decoys that record requests to unused API paths and expose the evidence for review.
 
 ### 🗂️ Full Packet Capture / Forensic
@@ -93,7 +91,7 @@ A curated collection of fantastic software, libraries, documents, books, and res
 * [netmap](https://github.com/luigirizzo/netmap) – framework for high speed packet I/O available for FreeBSD, Linux and Windows.
 * [PACKET_MMAP/TPACKET/AF_PACKET](https://www.kernel.org/doc/html/latest/networking/packet_mmap.html) – Linux kernel mechanism for high-performance packet capture and transmission.
 * [PF_RING](https://www.ntop.org/products/packet-capture/pf_ring/) – network socket dramatically improving packet capture speed.
-* [PF_RING ZC (Zero Copy)](https://www.ntop.org/products/packet-capture/pf_ring/pf_ring-zc-zero-copy/) – flexible packet processing framework achieving line rate at any packet size.
+* [PF_RING ZC (Zero Copy)](https://www.ntop.org/products/packet-capture/pf_ring/) – flexible packet processing framework achieving line rate at any packet size.
 * [PFQ](https://github.com/pfq/PFQ) – functional networking framework for efficient packet capture and in-kernel processing.
 
 ### 🔥 Firewall
@@ -161,15 +159,14 @@ A curated collection of fantastic software, libraries, documents, books, and res
 * [AlienVault Open Threat Exchange](https://otx.alienvault.com/) – collaborative threat intelligence network.
 * [AutoShun](https://www.autoshun.org/) – Snort plugin correlating attacks across sensors, honeypots and mail filters worldwide.
 * [CIFv2](https://github.com/csirtgadgets/massive-octo-spice) – cyber threat intelligence management system combining malicious threat information from many sources.
-* [CriticalStack](https://intel.criticalstack.com/) – free aggregated threat intel for the Zeek network security monitoring platform.
 * [DNS-BH](https://www.malwaredomains.com/) – listing of domains known to propagate malware and spyware.
 * [Emerging Threats - Open Source](https://doc.emergingthreats.net/) – open source community providing Suricata and Snort rules, firewall rules and IDS rulesets.
 * [FireEye OpenIOCs](https://github.com/fireeye/iocs) – FireEye publicly shared Indicators of Compromise.
 * [ICHI - Internet Cyber Health Index](https://ichi.global) – free, source-transparent daily barometer of global Internet cyber health, aggregating telemetry from 100+ public feeds into a single index; creator-maintained.
 * [IntelMQ](https://github.com/certtools/intelmq/) – solution for CERTs for collecting and processing security feeds using a message queue protocol.
-* [Internet Storm Center](https://www.dshield.org/reports.html) – free analysis and warning service for Internet threats.
+* [Internet Storm Center](https://isc.sans.edu/) – free analysis and warning service for Internet threats.
 * [MISP](https://www.misp-project.org/) – open source threat intelligence and sharing platform.
-* [OpenVAS NVT Feed](https://www.openvas.org/openvas-nvt-feed.html) – public feed of Network Vulnerability Tests containing 35,000+ NVTs.
+* [OpenVAS Community Feed](https://greenbone.github.io/docs/latest/) – free feed of vulnerability tests for OpenVAS, maintained by Greenbone.
 * [PhishTank](https://www.phishtank.com/) – collaborative clearing house for phishing data with open API.
 * [Project Honey Pot](https://www.projecthoneypot.org/) – distributed system for identifying spammers and harvesting bots.
 * [SBL / XBL / PBL / DBL / DROP / ROKSO](https://www.spamhaus.org/) – Spamhaus real-time anti-spam protection and blocklists.
@@ -203,12 +200,8 @@ A curated collection of fantastic software, libraries, documents, books, and res
 * [Recon-ng](https://github.com/lanmaster53/recon-ng) – full-featured Web Reconnaissance framework written in Python.
 * [sqlmap](https://sqlmap.org/) – open source penetration testing tool automating detection and exploitation of SQL injection.
 * [VibeShield & Vibe Security Checklist](https://github.com/zColdWater/vibe-security-checklist) – MIT web security hardening baselines, zero-dependency bundle secret scanner, and free read-only 116-check live URL & Observatory header scanner.
-* [w3af](https://w3af.org/) – Web Application Attack and Audit Framework.
+* [w3af](https://github.com/andresriancho/w3af) – Web Application Attack and Audit Framework.
 * [ZAP](https://www.zaproxy.org/) – OWASP Zed Attack Proxy, easy-to-use integrated penetration testing tool.
-
-### ⚡ Runtime Application Self-Protection
-
-* [Sqreen](https://www.sqreen.io/) – Runtime Application Self-Protection solution instrumenting and monitoring the app at runtime.
 
 ### 👨‍💻 Development
 
@@ -229,7 +222,6 @@ A curated collection of fantastic software, libraries, documents, books, and res
 ## 📊 Big Data
 
 * [Apache Metron](https://github.com/apache/metron) – integrates open source big data technologies for centralized security monitoring and analysis.
-* [Apache Spot](https://github.com/apache/spot) – open source software for leveraging insights from flow and packet analysis.
 * [binarypig](https://github.com/endgameinc/binarypig) – scalable binary data extraction in Hadoop for malware processing and analytics.
 * [data_hacking](https://github.com/ClickSecurity/data_hacking) – examples using IPython, Pandas, and Scikit Learn to get the most out of security data.
 * [hadoop-pcap](https://github.com/RIPE-NCC/hadoop-pcap) – Hadoop library to read packet capture (PCAP) files.
@@ -266,7 +258,6 @@ A curated collection of fantastic software, libraries, documents, books, and res
 
 ### 🌐 Online Resources
 
-* [Best Linux Penetration Testing Distributions @ CyberPunk](https://n0where.net/best-linux-penetration-testing-distributions/) – description of main penetration testing distributions.
 * [Security @ Distrowatch](https://distrowatch.com/search.php?category=Security) – website reviewing and tracking open source security operating systems.
 * [Security related Operating Systems @ Rawsec](https://inventory.raw.pm/) – complete list of security related operating systems.
 
@@ -320,7 +311,6 @@ A curated collection of fantastic software, libraries, documents, books, and res
 
 * [OWASP Serverless Top 10](https://owasp.org/www-project-serverless-top-10/) – list of top threats in serverless applications.
 * [PureSec](https://www.puresec.io/) – security for serverless functions.
-* [Snyk Serverless](https://snyk.io/solutions/serverless-security/) – Snyk security scanning for serverless applications.
 
 ---
 
