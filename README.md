@@ -194,6 +194,7 @@ A curated collection of fantastic software, libraries, documents, books, and res
 
 * [ACSTIS](https://github.com/tijme/angularjs-csti-scanner) – scans web applications for AngularJS Client-Side Template Injection vulnerabilities.
 * [Infection Monkey](https://github.com/guardicore/monkey) – semi-automatic pen testing tool for mapping and pen-testing networks.
+* [HackerMe](https://hackerme.ai/) – external website security scanner with a free tier, plain-language findings and fixes, and daily automated monitoring.
 * [Nikto](https://github.com/sullo/nikto) – open source web server scanner performing comprehensive tests against web servers.
 * [OWASP Testing Checklist v4](https://owasp.org/www-project-web-security-testing-guide/) – list of controls to test during a web vulnerability assessment.
 * [PTF](https://github.com/trustedsec/ptf) – Penetration Testers Framework providing modular support for up-to-date tools.
