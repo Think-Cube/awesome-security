@@ -127,6 +127,7 @@ A curated collection of fantastic software, libraries, documents, books, and res
 
 ### 🧹 Content Disarm & Reconstruct
 
+* [BrowserBox](https://browserbox.io) – commercial remote browser isolation running web pages and PDFs on a remote machine with download controls.
 * [DocBleach](https://github.com/docbleach/DocBleach) – open-source CDR software sanitizing Office, PDF and RTF documents.
 
 ### ⚙️ Configuration Management
