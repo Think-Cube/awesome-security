@@ -289,6 +289,7 @@ A curated collection of fantastic software, libraries, documents, books, and res
 
 ## 🐛 Vulnerability Management
 
+* [Dependency Radar](https://github.com/phil-on1407/dependency-radar) – local-first software composition analysis scanner that traces vulnerable locked dependencies to the direct dependency.
 * [Grype](https://github.com/anchore/grype) – vulnerability scanner for container images and filesystems.
 * [Nessus](https://www.tenable.com/products/nessus) – widely used commercial vulnerability scanner.
 * [OpenVAS](https://www.openvas.org/) – open source vulnerability scanner.
